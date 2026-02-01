@@ -1,0 +1,12 @@
+{
+  "name": "zenithal-gems",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site with Netlify Functions global view counter",
+  "dependencies": {
+    "@netlify/blobs": "^7.0.0"
+  },
+  "scripts": {
+    "build": "echo \"No build\""
+  }
+}
